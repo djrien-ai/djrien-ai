@@ -1,16 +1,18 @@
-## Hi there 👋
+### Rien Scheerlinck
 
-<!--
-**djrien-ai/djrien-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Enterprise Data & BI Architect** &bull; Founder at **Bohan VOF** (Belgium)
 
-Here are some ideas to get you started:
+I design and govern large-scale enterprise analytics landscapes, semantic model architectures, cross-workspace data lineage, and local AI/MCP developer tooling.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Enterprise & Advisory Inquiries - Email Bohan VOF](https://img.shields.io/badge/Enterprise_&_Advisory_Inquiries-Email_Bohan_VOF-0b63ce?logo=gmail&logoColor=white)](mailto:dj.rien@gmail.com?subject=Enterprise%20Data%20%26%20BI%20Inquiry%20-%20Bohan%20VOF)
+[![Explore PBI Doc Generator Demo](https://img.shields.io/badge/Live_Demo-PBI_Doc_Generator_v1.0-15803d?logo=github)](https://djrien-ai.github.io/pbi-doc-generator/)
+[![Support Open Source on Ko-fi](https://img.shields.io/badge/Support_Open_Source-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/rienscheerlinck)
+
+---
+
+#### Featured Open-Source Project
+- **[pbi-doc-generator](https://github.com/djrien-ai/pbi-doc-generator):** Zero-admin Power BI Workspace Catalog, Semantic Model Documentation (`TMDL`, `.pbix`, `.pbip`, `.xlsx`), Interactive End-to-End Lineage Explorer, and Local Model Context Protocol (MCP) Server (MIT License).
+
+#### Enterprise Advisory & Custom Integrations (`Bohan VOF`)
+Available for independent **Power BI & Enterprise BI Architecture Audits**, semantic model governance & consolidation, and automated CI/CD documentation & lineage pipelines (SharePoint, Confluence, Microsoft Purview).
+- **Direct Contact:** [dj.rien@gmail.com](mailto:dj.rien@gmail.com?subject=Enterprise%20Data%20%26%20BI%20Inquiry%20-%20Bohan%20VOF)
